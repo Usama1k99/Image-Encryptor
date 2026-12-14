@@ -1,0 +1,47 @@
+{
+  "even_64x48/list_key": {
+    "encrypt": "ed91a7e072265ba2d4c109dababb7f11bee56d9d08c3d9d419949447c039d5f7",
+    "decrypt_of_encrypt": "f3d156dbb0e054f2fe4e0506a4333b74cfdec7c7f466a676838e7f9aea8c9e2e",
+    "original": "f3d156dbb0e054f2fe4e0506a4333b74cfdec7c7f466a676838e7f9aea8c9e2e"
+  },
+  "even_64x48/text_key": {
+    "encrypt": "bf9154280df61c9920bb02a8b7239d492150eb01e48bfe504142266c97b910eb",
+    "decrypt_of_encrypt": "f3d156dbb0e054f2fe4e0506a4333b74cfdec7c7f466a676838e7f9aea8c9e2e",
+    "original": "f3d156dbb0e054f2fe4e0506a4333b74cfdec7c7f466a676838e7f9aea8c9e2e"
+  },
+  "even_64x48/short_key": {
+    "encrypt": "04678c1167cdbd6fa28afcd1a0dfebcb3981e0ff558a55941d2b70b0c978e500",
+    "decrypt_of_encrypt": "f3d156dbb0e054f2fe4e0506a4333b74cfdec7c7f466a676838e7f9aea8c9e2e",
+    "original": "f3d156dbb0e054f2fe4e0506a4333b74cfdec7c7f466a676838e7f9aea8c9e2e"
+  },
+  "odd_33x77/list_key": {
+    "encrypt": "e194cab2dbb6ab69d44f4a50730bca48b15b3dd40b622af1b3478e52ffd3f4f8",
+    "decrypt_of_encrypt": "f973d2dddab4af088a6e00f9b4dea2382211f8cb55adf6972b5d9a61010b186d",
+    "original": "f973d2dddab4af088a6e00f9b4dea2382211f8cb55adf6972b5d9a61010b186d"
+  },
+  "odd_33x77/text_key": {
+    "encrypt": "d28641e7a1499bdc8e48f21b157e6b0e9f9483d4905da68d45c9a751bddfed52",
+    "decrypt_of_encrypt": "f973d2dddab4af088a6e00f9b4dea2382211f8cb55adf6972b5d9a61010b186d",
+    "original": "f973d2dddab4af088a6e00f9b4dea2382211f8cb55adf6972b5d9a61010b186d"
+  },
+  "odd_33x77/short_key": {
+    "encrypt": "461b77e336bde5520a1eec1f4ed9bfb81a4332e29a5fd478ca00c8f7c067ff81",
+    "decrypt_of_encrypt": "f973d2dddab4af088a6e00f9b4dea2382211f8cb55adf6972b5d9a61010b186d",
+    "original": "f973d2dddab4af088a6e00f9b4dea2382211f8cb55adf6972b5d9a61010b186d"
+  },
+  "square_101/list_key": {
+    "encrypt": "a7444d0928c947fb4086402952ec9783aa8405b76bc9d9c4e2eb3fe80fba99e3",
+    "decrypt_of_encrypt": "02eeec022642af4e3f0ffd254fb413ebb813fde05adac8e5fea378eb41df7059",
+    "original": "02eeec022642af4e3f0ffd254fb413ebb813fde05adac8e5fea378eb41df7059"
+  },
+  "square_101/text_key": {
+    "encrypt": "2b8009e92a7d22fd5bf373543d3f665f028b5662bf31175ad62413347d4eb6e1",
+    "decrypt_of_encrypt": "02eeec022642af4e3f0ffd254fb413ebb813fde05adac8e5fea378eb41df7059",
+    "original": "02eeec022642af4e3f0ffd254fb413ebb813fde05adac8e5fea378eb41df7059"
+  },
+  "square_101/short_key": {
+    "encrypt": "13a60147ff4752128b85f40d2d0959800fc3cdac19178a4b8a10076503a27540",
+    "decrypt_of_encrypt": "02eeec022642af4e3f0ffd254fb413ebb813fde05adac8e5fea378eb41df7059",
+    "original": "02eeec022642af4e3f0ffd254fb413ebb813fde05adac8e5fea378eb41df7059"
+  }
+}

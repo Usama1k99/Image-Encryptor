@@ -39,37 +39,54 @@ def array_to_img(imgarr:np.ndarray, height:int, width:int):
     """
     return Image.fromarray(imgarr.reshape((height, width, 3)), "RGB")
 
-def encrypt_image(img:Image.Image,key:str="") -> Image.Image:
+def _no_progress(stage:str, fraction:float) -> None:
+    pass
+
+def encrypt_image(img:Image.Image,key:str="",on_progress=None) -> Image.Image:
     """
     Takes an image and key and encrypts the image using key and returns the encrypted image
 
     :param img: PIL.Image.Image - Image to be encrypted
+    :param on_progress: optional callable(stage:str, fraction:float), only reports progress, never changes output
     :return: PIL.Image.Image - Encrypted image
     """
+    report = on_progress or _no_progress
     key = utils.get_key(key)
+    report("key", 0.05)
     img = img.convert(mode="RGB") if img.mode != "RGB" else img
+    report("read", 0.15)
     width , height = img.size
     img_data = img_to_array(scrambler(img, key))
+    report("scramble", 0.60)
     xored = xor_img_data(img_data,key)
+    report("xor", 0.90)
     nimg = array_to_img(xored, height, width)
+    report("done", 1.0)
     return nimg
 
-def decrypt_image(img:Image.Image,key:str) -> Image.Image:
+def decrypt_image(img:Image.Image,key:str,on_progress=None) -> Image.Image:
     """
     Takes the image and key, and decrypts the encrypted image using key and returns the decrypted image
 
     :param img: image to be decrypted
     :param key: encryption key
+    :param on_progress: optional callable(stage:str, fraction:float), only reports progress, never changes output
     :return: PIL.Image.Image - Decrypted image
     """
+    report = on_progress or _no_progress
     key = utils.get_key(key)
+    report("key", 0.05)
     img = img.convert(mode="RGB") if img.mode != "RGB" else img
     width, height = img.size
     img_data = img_to_array(img)
+    report("read", 0.15)
     xored = xor_img_data(img_data, key)
+    report("xor", 0.40)
     img2 = array_to_img(xored, height=height, width=width)
     data = img_to_array(unscrambler(img2, key))
+    report("unscramble", 0.90)
     nimg = array_to_img(data, height, width)
+    report("done", 1.0)
     return nimg
 
 def resizer(img:Image.Image,max_size:int) -> Image.Image:
